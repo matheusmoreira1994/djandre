@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ André Castro</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #121212;
+      color: #f0f0f0;
+      font-family: 'Segoe UI', sans-serif;
+      overflow-x: hidden;
+    }
+    .section {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero {
+      background: url('fotos/andreso.jpeg') no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      color: #ffffff;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+      padding-bottom: 120px;
+      position: relative;
+    }
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3.2rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+    .hero h2 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-bottom: 1.2rem;
+    }
+    .btn-group-custom a {
+      margin: 8px;
+      background-color: #1db954;
+      color: #fff;
+      border-radius: 50%;
+      width: 48px;
+      height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+    }
+    .btn-group-custom a:hover {
+      background-color: #17a74a;
+    }
+    .embed-responsive iframe {
+      width: 100%;
+      max-width: 640px;
+      height: 360px;
+      margin: 20px auto;
+    }
+    .spotify-embed {
+      margin: auto;
+      max-width: 420px;
+    }
+    footer {
+      padding: 40px 20px;
+      background-color: #000;
+      text-align: center;
+      color: #bbb;
+    }
+    .fixed-buttons {
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      z-index: 999;
+    }
+    .fixed-buttons a {
+      margin: 10px 0;
+      width: 48px;
+      height: 48px;
+      background-color: #1db954;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mobile-nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: #0d1b2a;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      border-top: 1px solid #1db954;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+      z-index: 998;
+    }
+    .mobile-nav.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .mobile-nav a {
+      color: #1db954;
+      text-decoration: none;
+      font-size: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .mobile-nav a i {
+      font-size: 1.3rem;
+    }
+    .drive-link {
+      color: #1db954;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+    .drive-link:hover {
+      text-decoration: underline;
+    }
+    .gallery img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    .agenda-item {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero" id="hero">
+    <h1>DJ ANDRÉ CASTRO</h1>
+    <h2>Energia, vibe e conexão com o Céu</h2>
+    <div class="btn-group-custom">
+      <a href="#videos"><i class="fas fa-play-circle" title="Vídeos"></i></a>
+      <a href="#tracks"><i class="fas fa-music" title="Músicas"></i></a>
+      <a href="#bio"><i class="fas fa-user" title="Biografia"></i></a>
+      <!-- BOTÃO FIXO WHATSAPP
+      <a href="#photos"><i class="fas fa-camera" title="Fotos"></i></a>
+      <a href="#agenda"><i class="fas fa-calendar-alt" title="Agenda"></i></a>
+      -->
+      <a href="#social"><i class="fas fa-users" title="Social"></i></a>
+    </div>
+  </div>
+
+  <div class="section" id="videos">
+    <h2>Último Lançamento</h2>
+    <div class="embed-responsive">
+      <iframe src="https://www.youtube.com/embed/IZW7bssqC1w" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="section" id="tracks">
+    <h2>Faixas e Performances</h2>
+    <div class="spotify-embed">
+      <iframe style="border-radius:12px" src="https://open.spotify.com/embed/artist/2HhAM0bt5KpWRzPmMVIXFi?utm_source=generator" width="100%" height="380" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  </div>
+
+<div class="section text-white" id="bio" style="position: relative; background: url('/fotos/andremultidao.jpeg') no-repeat center center; background-size: cover;">
+  <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0,0,0,0.7); z-index: 1;"></div>
+  <div class="container" style="position: relative; z-index: 2; max-width: 800px; text-align: left;">
+    <h2 class="text-center">Biografia</h2>
+    <div id="bio-content">
+      <!-- Conteúdo da biografia será injetado aqui via JavaScript -->
+    </div>
+  </div>
+</div>
+  <script>
+  async function carregarBiografia() {
+    try {
+      const res = await fetch('admin/biografia/bio.json');
+      const data = await res.json();
+
+      // Trocar a imagem de fundo dinamicamente
+      const bioSection = document.getElementById('bio');
+      if (data.imagem) {
+        bioSection.style.backgroundImage = `url('${data.imagem}')`;
+      }
+
+      // Adicionar os parágrafos
+      const bioContent = document.getElementById('bio-content');
+      bioContent.innerHTML = data.paragrafos
+        .map(paragrafo => `<p>${paragrafo}</p>`)
+        .join('');
+    } catch (error) {
+      console.error('Erro ao carregar biografia:', error);
+      document.getElementById('bio-content').innerHTML = '<p>Erro ao carregar biografia.</p>';
+    }
+  }
+
+  window.addEventListener('DOMContentLoaded', carregarBiografia);
+</script>
+
+
+<!-- BOTÃO FIXO WHATSAPP
+  <div class="section" id="photos">
+    <h2>Fotos</h2>
+    <div class="container gallery">
+      <div class="row">
+        <div class="col-md-4"><img src="/foto1.jpg" alt="Apresentação 1"></div>
+        <div class="col-md-4"><img src="/foto2.jpg" alt="Apresentação 2"></div>
+        <div class="col-md-4"><img src="/foto3.jpg" alt="Apresentação 3"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="agenda">
+    <h2>Agenda</h2>
+    <div class="container">
+      <div class="agenda-item">
+        <h5>10 de Agosto - Festival de Música Cristã</h5>
+        <p>São Paulo - SP</p>
+      </div>
+      <div class="agenda-item">
+        <h5>20 de Agosto - Louvor Jovem</h5>
+        <p>Brasília - DF</p>
+      </div>
+      <div class="agenda-item">
+        <h5>05 de Setembro - Evangeliza Ponta Grossa</h5>
+        <p>Ponta Grossa - PR</p>
+      </div>
+    </div>
+  </div>
+  -->
+
+  <div class="section" id="social">
+    <h2>Instagram Feed</h2>
+    <iframe src="https://www.instagram.com/djandrecastro/embed" width="400" height="480" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+  </div>
+
+  <div class="section">
+    <h2>Fale com a equipe</h2>
+    <div class="btn-group-custom">
+      <a href="https://api.whatsapp.com/send/?phone=5561994186251&text&type=phone_number&app_absent=0" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="mailto:contato@djandre.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.instagram.com/djandrecastro/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p style="margin-top: 30px; font-weight: bold; color: #1db954">Material Promocional:</p>
+    <p><a class="drive-link" href="https://drive.google.com/drive/folders/1wRtUcqEUQRPCulXx1tGDzyOuOwpwqiy7" target="_blank">presskitdjandrecastro.com</a></p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 DJ André - Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- MENU MOBILE NAV -->
+  <nav class="mobile-nav d-md-none" id="mobileMenu">
+    <a href="#videos"><i class="fas fa-play-circle"></i><span>Vídeos</span></a>
+    <a href="#tracks"><i class="fas fa-music"></i><span>Músicas</span></a>
+    <a href="#bio"><i class="fas fa-user"></i><span>Bio</span></a>
+     <!-- BOTÃO FIXO WHATSAPP
+    <a href="#photos"><i class="fas fa-camera"></i><span>Fotos</span></a>
+    <a href="#agenda"><i class="fas fa-calendar-alt"></i><span>Agenda</span></a>
+    -->
+    <a href="#social"><i class="fas fa-users"></i><span>Social</span></a>
+  </nav>
+
+  <!-- BOTÃO FIXO WHATSAPP -->
+  <div class="fixed-buttons">
+    <a href="https://api.whatsapp.com/send/?phone=5561994186251&text&type=phone_number&app_absent=0" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    const hero = document.getElementById('hero');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function toggleMenuVisibility() {
+      const heroBottom = hero.getBoundingClientRect().bottom;
+      if (heroBottom <= 0) {
+        mobileMenu.classList.add('show');
+      } else {
+        mobileMenu.classList.remove('show');
+      }
+    }
+
+    document.addEventListener('scroll', toggleMenuVisibility);
+    window.addEventListener('DOMContentLoaded', toggleMenuVisibility);
+  </script>
+
+</body>
+</html>
